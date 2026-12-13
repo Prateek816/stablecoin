@@ -4,7 +4,7 @@ pub mod instructions;
 use anchor_lang::prelude::*;
 pub use instructions::*;
 
-declare_id!("CWmj86ohTg2kz1FnmEmHB8EBRuBxc9UQRHTnu4NV7Ygt");
+declare_id!("9iFBzCQjyCSahBj9SL82NMoudoKMYGC2638CAqcH7EdM");
 
 #[program]
 pub mod remittance_stablecoin {
